@@ -84,7 +84,7 @@ Click any file below to open it directly on GitHub. Jupyter notebooks are render
 
 | File | Click to View | What You'll See |
 |---|---|---|
-| 📓 Notebook | [**Penguin_Species_Predictor.ipynb**](./Penguin Species Predictor.ipynb) | Training code, accuracy, classification report |
+| 📓 Notebook | [**Penguin_Species_Predictor.ipynb**](./PenguinSpeciesPredictor.ipynb) | Training code, accuracy, classification report |
 | 🐍 Web App | [**PenguinPredictorApp.py**](./PenguinPredictorApp.py) | Streamlit app source code |
 | 🧠 Model | [**penguin_model.pkl**](./penguin_model.pkl) | Trained model file (binary, download only) |
 
