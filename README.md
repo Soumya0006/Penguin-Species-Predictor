@@ -52,7 +52,7 @@ This project classifies penguins into one of three species — **Adelie**, **Chi
 
 A short walkthrough of the app: adjusting measurements, running predictions, and exploring the charts.
 
-https://github.com/user-attachments/assets/your-video-id
+https://github.com/user-attachments/assets/21a77fe1-5b74-4b84-ba25-98eb3095d336
 
 > 📺 Video not loading? [**Watch / download the demo**](./demo/penguin_demo.mp4)
 
@@ -184,10 +184,10 @@ Have questions, feedback, or collaboration ideas? Feel free to reach out.
 
 | Platform | Link |
 |---|---|
-| 👤 **Name** | `Your Name` |
-| 💼 **LinkedIn** | [linkedin.com/in/your-profile](https://www.linkedin.com/in/your-profile) |
-| 📧 **Email** | [your.email@example.com](mailto:your.email@example.com) |
-| 🐙 **GitHub** | [github.com/your-username](https://github.com/your-username) |
+| 👤 **Name** | `Soumya Ranjan Das` |
+| 💼 **LinkedIn** | [linkedin.com](https://www.linkedin.com/in/soumya-ranjan-das-660a1140b/) |
+| 📧 **Email** | [email.Com](mailto:sd5916111@gmail.com) |
+| 🐙 **GitHub** | [github.com](https://github.com/https://github.com/Soumya0006) |
 
 ---
 
