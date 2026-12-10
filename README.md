@@ -187,7 +187,7 @@ Have questions, feedback, or collaboration ideas? Feel free to reach out.
 | 👤 **Name** | `Soumya Ranjan Das` |
 | 💼 **LinkedIn** | [linkedin.com](https://www.linkedin.com/in/soumya-ranjan-das-660a1140b/) |
 | 📧 **Email** | [email.Com](mailto:sd5916111@gmail.com) |
-| 🐙 **GitHub** | [github.com](https://github.com/https://github.com/Soumya0006) |
+| 🐙 **GitHub** | [github.com](https://github.com/Soumya0006) |
 
 ---
 
